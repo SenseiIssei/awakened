@@ -2,7 +2,7 @@
 
 A Solo Leveling inspired RPG system for Fabric servers on Minecraft 26.3.
 
-Players awaken as hunters, level up, spend stat and skill points, clear gates and dungeons, survive the blood moon, collect gear sets and enchantments, and bring 3D anime companions along. Everything runs on the server: vanilla clients can join and play. An optional client mod adds keybinds, a set HUD and the companion models.
+Players awaken as hunters, level up, spend stat and skill points, clear gates and dungeons, survive the blood moon, and collect gear sets and enchantments. Everything runs on the server: vanilla clients can join and play. An optional client mod adds keybinds, a set HUD and the glide pose.
 
 ![Awakening](docs/screenshots/awakening.jpg)
 
@@ -14,7 +14,6 @@ Players awaken as hunters, level up, spend stat and skill points, clear gates an
 - **Blood moon**: every few nights the sky turns red, extra monsters spawn, night bosses roam and loot is doubled.
 - **Gear**: rarities from common to primordial, gear score, set bonuses, a forge, an armory and custom enchantments.
 - **Shadows**: raise defeated enemies as shadow soldiers.
-- **Companions**: four animated 3D companions (Kohaku, Akane, Luna, Hana) that follow and help you.
 - **Kagerou**: a sky event where a challenger opens the heavens and fights the final boss.
 - **Own dimensions**: a dungeon world, a hell and a hive realm.
 - **Languages**: English by default. German is built in as well (see `system.language`).
@@ -25,7 +24,7 @@ Players awaken as hunters, level up, spend stat and skill points, clear gates an
 |---|---|
 | ![Gate](docs/screenshots/gate.jpg) | ![Gate dialog](docs/screenshots/gate-dialog.jpg) |
 | ![Dungeon](docs/screenshots/dungeon.jpg) | ![Status menu](docs/screenshots/status-menu.jpg) |
-| ![Skills](docs/screenshots/skills.jpg) | ![Companion](docs/screenshots/companion.jpg) |
+| ![Skills](docs/screenshots/skills.jpg) | |
 
 ## Install
 
@@ -35,13 +34,13 @@ Players awaken as hunters, level up, spend stat and skill points, clear gates an
 2. Put `awakened-<version>.jar` from the [Releases](../../releases) page into `mods/`.
 3. Start the server once. The config is written to `config/awakened.json`.
 
-### Resource pack (models, textures, companions)
+### Resource pack (models and textures)
 
 The pack is offered to players by the server, so they get it automatically when they join.
 
 1. Download `awakened-<hash>.zip` from the same release. Keep the file name as it is: the mod checks it.
 2. Put it on any web host that serves files directly, or simply use the release itself.
-3. Set `pack.base` in `config/awakened.json` to the folder URL, for example the release download folder of this repository: `https://github.com/<owner>/awakened/releases/download/v1.0.0/`
+3. Set `pack.base` in `config/awakened.json` to the folder URL, for example the release download folder of this repository: `https://github.com/<owner>/awakened/releases/download/v1.0.1/`
 4. Restart. Players who accept the pack see the custom models. Players who decline still play with vanilla look.
 
 ### Client mod (optional)
@@ -49,8 +48,7 @@ The pack is offered to players by the server, so they get it automatically when 
 Put `awakened-client-<version>.jar` into the client's `mods/` folder together with Fabric API. It adds:
 
 - keybinds for status, menu and skills (Options > Controls),
-- the set HUD and the glide pose,
-- the 3D companion models.
+- the set HUD and the glide pose.
 
 ## Commands
 
@@ -64,11 +62,10 @@ Player commands (most have an English and a German name):
 | `/collect` | Collect stored loot |
 | `/equipment`, `/armory`, `/forge`, `/enchanter` | Gear |
 | `/shadows`, `/arise` | Shadow soldiers |
-| `/buddy` | Companions |
 | `/leaderboard`, `/season`, `/weekly`, `/chronicle` | Progress and rankings |
 | `/handbook`, `/tutorial` | Help and guided tutorial |
 
-Admin commands (permission level 2): `/gate spawn <rank> [kind] [theme] [layout]`, `/gate close`, `/bloodmoon start|stop|status`, `/fsboss`, `/fa ...`, `/buddy admin alle`.
+Admin commands (permission level 2): `/gate spawn <rank> [kind] [theme] [layout]`, `/gate close`, `/bloodmoon start|stop|status`, `/fsboss`, `/fa ...`.
 
 ## Config
 

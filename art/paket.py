@@ -3,8 +3,7 @@
 Aufruf: python -I art/paket.py      (danach die Mod bauen, sie enthaelt das Verzeichnis)
 Ergebnis: art/aus/awakened-<sha1>.zip und src/main/resources/awakened_art.json
 Die Fluegel (items/fx, models/fx, textures/item/fx) kommen aus fluegel.py und gehoeren nicht ins
-Verzeichnis "items" der json (das listet nur Ausruestung unter gear/). Dasselbe gilt fuer die Begleiterinnen
-aus begleiter.py (Skins unter textures/entity/begleiter, Zubehoer unter fx/begleiter).
+Verzeichnis "items" der json (das listet nur Ausruestung unter gear/).
 """
 import hashlib
 import json
@@ -97,18 +96,9 @@ def fluegel():
             assert os.path.exists(os.path.join(P, 'assets/awakened', t, 'fx', n + '.json')), (t, n)
 
 
-def begleiter():
-    """Skins und Zubehoer der Begleiterinnen neu bauen und pruefen (textures/entity/begleiter, fx/begleiter)."""
-    import begleiter as bg
-    bg.bauen()
-    f = bg.pruefen()
-    assert not f, f
-
-
 def main():
     tooltip()
     fluegel()
-    begleiter()
     json.dump({"pack": {"description": "Awakened", "pack_format": 97, "min_format": 97, "max_format": 97}}, open(os.path.join(P, 'pack.mcmeta'), 'w'))
     items = {}
     for n in ('index-waffen.json', 'index-ruestung.json'):

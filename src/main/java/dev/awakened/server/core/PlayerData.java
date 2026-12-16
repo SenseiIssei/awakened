@@ -48,10 +48,6 @@ public final class PlayerData {
     /** Dungeon-Chronik: Bauart -> Anzahl, "Bauart:Rang" -> Bestzeit in Sekunden. */
     public Map<String, Integer> styleClears = new HashMap<>();
     public Map<String, Integer> bestTimes = new HashMap<>();
-    /** Begleiterinnen (buddy/Begleiter): freigeschaltet, gerade gerufen ("" = keine), Erfahrung je Begleiterin. */
-    public java.util.Set<String> buddies = new java.util.HashSet<>();
-    public String buddy = "";
-    public Map<String, Integer> buddyXp = new HashMap<>();
 
     /** God-Stufe ueber SSS (0 = keine, 1 bis 5). */
     public int god;

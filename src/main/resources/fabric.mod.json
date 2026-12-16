@@ -3,7 +3,7 @@
   "id": "awakened",
   "version": "${version}",
   "name": "Awakened",
-  "description": "A Solo Leveling inspired RPG system for Fabric servers: levels and stats, skills, quests, gates and dungeons, blood moon, custom gear and enchantments, 3D companions. Server side, vanilla clients can join.",
+  "description": "A Solo Leveling inspired RPG system for Fabric servers: levels and stats, skills, quests, gates and dungeons, blood moon, custom gear and enchantments. Server side, vanilla clients can join.",
   "authors": [
     "Awakened contributors"
   ],

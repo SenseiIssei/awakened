@@ -27,7 +27,6 @@ public class Awakened implements ModInitializer {
             "dev.awakened.server.party.Party",
             "dev.awakened.server.pvp.Duel",
             "dev.awakened.server.dream.Traeume",
-            "dev.awakened.server.buddy.Begleiter",
             "dev.awakened.server.hell.Hoellenschlund",
             "dev.awakened.server.wabe.Wabenreich",
     };

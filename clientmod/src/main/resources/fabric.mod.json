@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "awakened_client",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "name": "Awakened Client",
-  "description": "Client side of Awakened: keybinds, set HUD, glide pose and the 3D companion models. Optional, the server mod works without it.",
+  "description": "Client side of Awakened: keybinds, set HUD and glide pose. Optional, the server mod works without it.",
   "authors": [
     "Awakened contributors"
   ],

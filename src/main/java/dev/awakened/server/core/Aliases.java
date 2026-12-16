@@ -11,7 +11,7 @@ public final class Aliases {
     private Aliases() {}
 
     private static final String[][] MAP = {
-            {"ausruestung", "equipment"}, {"begleiter", "companion"}, {"chronik", "chronicle"}, {"goetterhalle", "pantheon"},
+            {"ausruestung", "equipment"}, {"chronik", "chronicle"}, {"goetterhalle", "pantheon"},
             {"haendler", "merchant"}, {"handbuch", "handbook"}, {"pruefung", "trial"}, {"rangliste", "leaderboard"},
             {"ruestkammer", "armory"}, {"saison", "season"}, {"schatten", "shadows"}, {"schmiede", "forge"},
             {"sternenpfad", "starpath"}, {"traum", "dream"}, {"wabenreich", "hive"}, {"woche", "weekly"}};
