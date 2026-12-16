@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:geisterhof"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:geisterhof"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:geisterhof"
+   }
+  ]
+ }
+}

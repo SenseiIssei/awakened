@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:fechterzunft"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:fechterzunft"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:fechterzunft"
+   }
+  ]
+ }
+}

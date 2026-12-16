@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:samum"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:samum"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:samum"
+   }
+  ]
+ }
+}

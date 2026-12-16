@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:zuendelmeister"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:zuendelmeister"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:zuendelmeister"
+   }
+  ]
+ }
+}

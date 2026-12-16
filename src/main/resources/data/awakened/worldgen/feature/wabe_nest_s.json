@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:simple_block",
+  "to_place": {
+    "type": "minecraft:weighted",
+    "entries": [
+      {
+        "data": {
+          "id": "minecraft:bee_nest",
+          "properties": {
+            "facing": "south",
+            "honey_level": "0"
+          }
+        },
+        "weight": 3
+      },
+      {
+        "data": {
+          "id": "minecraft:bee_nest",
+          "properties": {
+            "facing": "south",
+            "honey_level": "5"
+          }
+        },
+        "weight": 1
+      },
+      {
+        "data": {
+          "id": "minecraft:beehive",
+          "properties": {
+            "facing": "south",
+            "honey_level": "0"
+          }
+        },
+        "weight": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:sporenhueter"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:sporenhueter"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:sporenhueter"
+   }
+  ]
+ }
+}

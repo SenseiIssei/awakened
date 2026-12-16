@@ -1,0 +1,24 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:schattenkaiser"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:schattenkaiser"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:schattenkaiser"
+   }
+  ],
+  "wings": [
+   {
+    "texture": "awakened:schattenkaiser"
+   }
+  ]
+ }
+}

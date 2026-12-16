@@ -1,0 +1,29 @@
+{
+  "ambient_light": 0.22,
+  "attributes": {
+    "minecraft:audio/background_music": {
+      "default": { "max_delay": 9000, "min_delay": 3000, "replace_current_music": true, "sound": "minecraft:music.nether.soul_sand_valley" }
+    },
+    "minecraft:gameplay/bed_rule": { "can_set_spawn": "never", "can_sleep": "never", "destroy_on_use": false },
+    "minecraft:gameplay/respawn_anchor_works": false,
+    "minecraft:visual/ambient_light_color": "#2a1f3a",
+    "minecraft:visual/fog_color": "#120a1e",
+    "minecraft:visual/sky_color": "#0b0414",
+    "minecraft:visual/sky_light_color": "#7a5cff",
+    "minecraft:visual/sky_light_factor": 0.0
+  },
+  "coordinate_scale": 1.0,
+  "default_clock": "minecraft:the_end",
+  "has_ceiling": false,
+  "has_ender_dragon_fight": false,
+  "has_fixed_time": true,
+  "has_skylight": false,
+  "height": 256,
+  "infiniburn": "#minecraft:infiniburn_end",
+  "logical_height": 256,
+  "min_y": 0,
+  "monster_spawn_block_light_limit": 0,
+  "monster_spawn_light_level": 0,
+  "skybox": "end",
+  "timelines": "#minecraft:universal"
+}

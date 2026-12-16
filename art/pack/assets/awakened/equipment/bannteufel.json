@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:bannteufel"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:bannteufel"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:bannteufel"
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:sternentreiber"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:sternentreiber"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:sternentreiber"
+   }
+  ]
+ }
+}

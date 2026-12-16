@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:kettenbund"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:kettenbund"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:kettenbund"
+   }
+  ]
+ }
+}

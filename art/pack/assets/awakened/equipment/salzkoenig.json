@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:salzkoenig"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:salzkoenig"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:salzkoenig"
+   }
+  ]
+ }
+}

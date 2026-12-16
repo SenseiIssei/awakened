@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:leerengang"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:leerengang"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:leerengang"
+   }
+  ]
+ }
+}

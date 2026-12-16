@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:sturmrufer"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:sturmrufer"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:sturmrufer"
+   }
+  ]
+ }
+}

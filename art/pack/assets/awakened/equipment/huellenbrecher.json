@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:huellenbrecher"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:huellenbrecher"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:huellenbrecher"
+   }
+  ]
+ }
+}

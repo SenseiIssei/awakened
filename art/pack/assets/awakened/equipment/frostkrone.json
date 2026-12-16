@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:frostkrone"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:frostkrone"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:frostkrone"
+   }
+  ]
+ }
+}

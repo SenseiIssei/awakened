@@ -1,0 +1,1 @@
+{"model":{"type":"minecraft:condition","property":"minecraft:using_item","on_false":{"type":"minecraft:model","model":"awakened:gear/pulsschlag"},"on_true":{"type":"minecraft:model","model":"awakened:gear/pulsschlag_block"}}}

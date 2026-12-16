@@ -1,0 +1,24 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:glutatem"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:glutatem"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:glutatem"
+   }
+  ],
+  "wings": [
+   {
+    "texture": "awakened:glutatem"
+   }
+  ]
+ }
+}

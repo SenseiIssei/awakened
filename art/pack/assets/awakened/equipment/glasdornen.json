@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:glasdornen"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:glasdornen"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:glasdornen"
+   }
+  ]
+ }
+}

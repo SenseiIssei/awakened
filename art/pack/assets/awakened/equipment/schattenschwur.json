@@ -1,0 +1,24 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:schattenschwur"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:schattenschwur"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:schattenschwur"
+   }
+  ],
+  "wings": [
+   {
+    "texture": "awakened:schattenschwur"
+   }
+  ]
+ }
+}

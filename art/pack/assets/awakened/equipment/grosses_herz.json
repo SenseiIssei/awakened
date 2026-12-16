@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:grosses_herz"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:grosses_herz"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:grosses_herz"
+   }
+  ]
+ }
+}

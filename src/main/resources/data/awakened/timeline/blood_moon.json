@@ -1,0 +1,206 @@
+{
+  "clock": "awakened:blood_moon",
+  "period_ticks": 168000,
+  "tracks": {
+    "minecraft:visual/sky_color": {
+      "modifier": "alpha_blend",
+      "keyframes": [
+        {
+          "ticks": 0,
+          "value": "#006a0000"
+        },
+        {
+          "ticks": 156000,
+          "value": "#006a0000"
+        },
+        {
+          "ticks": 157200,
+          "value": "#cc6a0000"
+        },
+        {
+          "ticks": 166800,
+          "value": "#cc6a0000"
+        },
+        {
+          "ticks": 167800,
+          "value": "#006a0000"
+        }
+      ]
+    },
+    "minecraft:visual/fog_color": {
+      "modifier": "alpha_blend",
+      "keyframes": [
+        {
+          "ticks": 0,
+          "value": "#005a0505"
+        },
+        {
+          "ticks": 156000,
+          "value": "#005a0505"
+        },
+        {
+          "ticks": 157200,
+          "value": "#b35a0505"
+        },
+        {
+          "ticks": 166800,
+          "value": "#b35a0505"
+        },
+        {
+          "ticks": 167800,
+          "value": "#005a0505"
+        }
+      ]
+    },
+    "minecraft:visual/sky_light_color": {
+      "modifier": "alpha_blend",
+      "keyframes": [
+        {
+          "ticks": 0,
+          "value": "#00ff4030"
+        },
+        {
+          "ticks": 156000,
+          "value": "#00ff4030"
+        },
+        {
+          "ticks": 157200,
+          "value": "#d9ff4030"
+        },
+        {
+          "ticks": 166800,
+          "value": "#d9ff4030"
+        },
+        {
+          "ticks": 167800,
+          "value": "#00ff4030"
+        }
+      ]
+    },
+    "minecraft:visual/sky_light_factor": {
+      "modifier": "maximum",
+      "keyframes": [
+        {
+          "ticks": 0,
+          "value": 0.0
+        },
+        {
+          "ticks": 156000,
+          "value": 0.0
+        },
+        {
+          "ticks": 157200,
+          "value": 0.34
+        },
+        {
+          "ticks": 166800,
+          "value": 0.34
+        },
+        {
+          "ticks": 167800,
+          "value": 0.0
+        }
+      ]
+    },
+    "minecraft:visual/cloud_color": {
+      "modifier": "alpha_blend",
+      "keyframes": [
+        {
+          "ticks": 0,
+          "value": "#005a1010"
+        },
+        {
+          "ticks": 156000,
+          "value": "#005a1010"
+        },
+        {
+          "ticks": 157200,
+          "value": "#cc5a1010"
+        },
+        {
+          "ticks": 166800,
+          "value": "#cc5a1010"
+        },
+        {
+          "ticks": 167800,
+          "value": "#005a1010"
+        }
+      ]
+    },
+    "minecraft:visual/sunrise_sunset_color": {
+      "modifier": "multiply",
+      "keyframes": [
+        {
+          "ticks": 0,
+          "value": "#ffffffff"
+        },
+        {
+          "ticks": 156000,
+          "value": "#ffffffff"
+        },
+        {
+          "ticks": 157200,
+          "value": "#ffff3a2a"
+        },
+        {
+          "ticks": 166800,
+          "value": "#ffff3a2a"
+        },
+        {
+          "ticks": 167800,
+          "value": "#ffffffff"
+        }
+      ]
+    },
+    "minecraft:visual/ambient_light_color": {
+      "modifier": "alpha_blend",
+      "keyframes": [
+        {
+          "ticks": 0,
+          "value": "#003c0808"
+        },
+        {
+          "ticks": 156000,
+          "value": "#003c0808"
+        },
+        {
+          "ticks": 157200,
+          "value": "#b33c0808"
+        },
+        {
+          "ticks": 166800,
+          "value": "#b33c0808"
+        },
+        {
+          "ticks": 167800,
+          "value": "#003c0808"
+        }
+      ]
+    },
+    "minecraft:visual/star_brightness": {
+      "modifier": "multiply",
+      "keyframes": [
+        {
+          "ticks": 0,
+          "value": 1.0
+        },
+        {
+          "ticks": 156000,
+          "value": 1.0
+        },
+        {
+          "ticks": 157200,
+          "value": 0.15
+        },
+        {
+          "ticks": 166800,
+          "value": 0.15
+        },
+        {
+          "ticks": 167800,
+          "value": 1.0
+        }
+      ]
+    }
+  }
+}

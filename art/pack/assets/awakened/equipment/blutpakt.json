@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:blutpakt"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:blutpakt"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:blutpakt"
+   }
+  ]
+ }
+}

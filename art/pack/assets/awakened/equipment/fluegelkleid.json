@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:fluegelkleid"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:fluegelkleid"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:fluegelkleid"
+   }
+  ]
+ }
+}

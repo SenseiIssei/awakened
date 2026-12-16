@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:ausguck"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:ausguck"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:ausguck"
+   }
+  ]
+ }
+}

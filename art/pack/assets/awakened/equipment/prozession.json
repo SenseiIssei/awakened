@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:prozession"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:prozession"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:prozession"
+   }
+  ]
+ }
+}

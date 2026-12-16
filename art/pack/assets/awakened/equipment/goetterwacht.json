@@ -1,0 +1,24 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:goetterwacht"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:goetterwacht"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:goetterwacht"
+   }
+  ],
+  "wings": [
+   {
+    "texture": "awakened:goetterwacht"
+   }
+  ]
+ }
+}

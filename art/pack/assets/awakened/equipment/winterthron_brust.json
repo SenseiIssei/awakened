@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:winterthron_brust"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:winterthron_brust"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:winterthron_brust"
+   }
+  ]
+ }
+}

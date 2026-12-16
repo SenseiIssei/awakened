@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:spiegelwacht"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:spiegelwacht"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:spiegelwacht"
+   }
+  ]
+ }
+}

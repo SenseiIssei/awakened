@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "awakened",
+  "version": "${version}",
+  "name": "Awakened",
+  "description": "A Solo Leveling inspired RPG system for Fabric servers: levels and stats, skills, quests, gates and dungeons, blood moon, custom gear and enchantments, 3D companions. Server side, vanilla clients can join.",
+  "authors": [
+    "Awakened contributors"
+  ],
+  "license": "MIT",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "dev.awakened.server.Awakened"
+    ]
+  },
+  "mixins": [
+    "awakened.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.0",
+    "minecraft": "~26.3",
+    "fabric-api": "*"
+  }
+}

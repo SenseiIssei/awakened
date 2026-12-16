@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:stille_sporen_schuhe"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:stille_sporen_schuhe"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:stille_sporen_schuhe"
+   }
+  ]
+ }
+}

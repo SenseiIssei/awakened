@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.awakened.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["OwnWingsMixin", "GlidePoseMixin", "BuddyStateMixin", "BuddyExtractMixin", "BuddySubmitMixin", "NameInvoker", "BuddyTailMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

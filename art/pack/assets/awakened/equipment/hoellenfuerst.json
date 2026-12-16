@@ -1,0 +1,24 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:hoellenfuerst"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:hoellenfuerst"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:hoellenfuerst"
+   }
+  ],
+  "wings": [
+   {
+    "texture": "awakened:hoellenfuerst"
+   }
+  ]
+ }
+}

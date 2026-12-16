@@ -1,0 +1,266 @@
+{
+  "clock": "minecraft:overworld",
+  "period_ticks": 1344000,
+  "tracks": {
+    "minecraft:visual/moon_phase": {
+      "keyframes": [
+        {
+          "ticks": 0,
+          "value": "full_moon"
+        },
+        {
+          "ticks": 24000,
+          "value": "waning_gibbous"
+        },
+        {
+          "ticks": 48000,
+          "value": "third_quarter"
+        },
+        {
+          "ticks": 72000,
+          "value": "waning_crescent"
+        },
+        {
+          "ticks": 96000,
+          "value": "new_moon"
+        },
+        {
+          "ticks": 120000,
+          "value": "waxing_crescent"
+        },
+        {
+          "ticks": 144000,
+          "value": "first_quarter"
+        },
+        {
+          "ticks": 156000,
+          "value": "full_moon"
+        },
+        {
+          "ticks": 168000,
+          "value": "waxing_gibbous"
+        },
+        {
+          "ticks": 192000,
+          "value": "full_moon"
+        },
+        {
+          "ticks": 216000,
+          "value": "waning_gibbous"
+        },
+        {
+          "ticks": 240000,
+          "value": "third_quarter"
+        },
+        {
+          "ticks": 264000,
+          "value": "waning_crescent"
+        },
+        {
+          "ticks": 288000,
+          "value": "new_moon"
+        },
+        {
+          "ticks": 312000,
+          "value": "waxing_crescent"
+        },
+        {
+          "ticks": 324000,
+          "value": "full_moon"
+        },
+        {
+          "ticks": 336000,
+          "value": "first_quarter"
+        },
+        {
+          "ticks": 360000,
+          "value": "waxing_gibbous"
+        },
+        {
+          "ticks": 384000,
+          "value": "full_moon"
+        },
+        {
+          "ticks": 408000,
+          "value": "waning_gibbous"
+        },
+        {
+          "ticks": 432000,
+          "value": "third_quarter"
+        },
+        {
+          "ticks": 456000,
+          "value": "waning_crescent"
+        },
+        {
+          "ticks": 480000,
+          "value": "new_moon"
+        },
+        {
+          "ticks": 492000,
+          "value": "full_moon"
+        },
+        {
+          "ticks": 504000,
+          "value": "waxing_crescent"
+        },
+        {
+          "ticks": 528000,
+          "value": "first_quarter"
+        },
+        {
+          "ticks": 552000,
+          "value": "waxing_gibbous"
+        },
+        {
+          "ticks": 576000,
+          "value": "full_moon"
+        },
+        {
+          "ticks": 600000,
+          "value": "waning_gibbous"
+        },
+        {
+          "ticks": 624000,
+          "value": "third_quarter"
+        },
+        {
+          "ticks": 648000,
+          "value": "waning_crescent"
+        },
+        {
+          "ticks": 660000,
+          "value": "full_moon"
+        },
+        {
+          "ticks": 672000,
+          "value": "new_moon"
+        },
+        {
+          "ticks": 696000,
+          "value": "waxing_crescent"
+        },
+        {
+          "ticks": 720000,
+          "value": "first_quarter"
+        },
+        {
+          "ticks": 744000,
+          "value": "waxing_gibbous"
+        },
+        {
+          "ticks": 768000,
+          "value": "full_moon"
+        },
+        {
+          "ticks": 792000,
+          "value": "waning_gibbous"
+        },
+        {
+          "ticks": 816000,
+          "value": "third_quarter"
+        },
+        {
+          "ticks": 828000,
+          "value": "full_moon"
+        },
+        {
+          "ticks": 840000,
+          "value": "waning_crescent"
+        },
+        {
+          "ticks": 864000,
+          "value": "new_moon"
+        },
+        {
+          "ticks": 888000,
+          "value": "waxing_crescent"
+        },
+        {
+          "ticks": 912000,
+          "value": "first_quarter"
+        },
+        {
+          "ticks": 936000,
+          "value": "waxing_gibbous"
+        },
+        {
+          "ticks": 960000,
+          "value": "full_moon"
+        },
+        {
+          "ticks": 984000,
+          "value": "waning_gibbous"
+        },
+        {
+          "ticks": 996000,
+          "value": "full_moon"
+        },
+        {
+          "ticks": 1008000,
+          "value": "third_quarter"
+        },
+        {
+          "ticks": 1032000,
+          "value": "waning_crescent"
+        },
+        {
+          "ticks": 1056000,
+          "value": "new_moon"
+        },
+        {
+          "ticks": 1080000,
+          "value": "waxing_crescent"
+        },
+        {
+          "ticks": 1104000,
+          "value": "first_quarter"
+        },
+        {
+          "ticks": 1128000,
+          "value": "waxing_gibbous"
+        },
+        {
+          "ticks": 1152000,
+          "value": "full_moon"
+        },
+        {
+          "ticks": 1164000,
+          "value": "full_moon"
+        },
+        {
+          "ticks": 1176000,
+          "value": "waning_gibbous"
+        },
+        {
+          "ticks": 1200000,
+          "value": "third_quarter"
+        },
+        {
+          "ticks": 1224000,
+          "value": "waning_crescent"
+        },
+        {
+          "ticks": 1248000,
+          "value": "new_moon"
+        },
+        {
+          "ticks": 1272000,
+          "value": "waxing_crescent"
+        },
+        {
+          "ticks": 1296000,
+          "value": "first_quarter"
+        },
+        {
+          "ticks": 1320000,
+          "value": "waxing_gibbous"
+        },
+        {
+          "ticks": 1332000,
+          "value": "full_moon"
+        }
+      ]
+    }
+  }
+}

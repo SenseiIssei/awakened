@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:kerkermeister"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:kerkermeister"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:kerkermeister"
+   }
+  ]
+ }
+}

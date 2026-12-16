@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:fluchtraeger"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:fluchtraeger"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:fluchtraeger"
+   }
+  ]
+ }
+}

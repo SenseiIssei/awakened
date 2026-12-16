@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:walfaenger"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:walfaenger"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:walfaenger"
+   }
+  ]
+ }
+}

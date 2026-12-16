@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:letzte_wache"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:letzte_wache"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:letzte_wache"
+   }
+  ]
+ }
+}

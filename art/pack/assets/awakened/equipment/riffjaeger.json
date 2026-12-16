@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:riffjaeger"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:riffjaeger"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:riffjaeger"
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:gauklerzunft"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:gauklerzunft"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:gauklerzunft"
+   }
+  ]
+ }
+}

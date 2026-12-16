@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:rottenkoenig"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:rottenkoenig"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:rottenkoenig"
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:kesselflicker"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:kesselflicker"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:kesselflicker"
+   }
+  ]
+ }
+}

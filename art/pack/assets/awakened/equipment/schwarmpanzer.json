@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:schwarmpanzer"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:schwarmpanzer"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:schwarmpanzer"
+   }
+  ]
+ }
+}

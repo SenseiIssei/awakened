@@ -1,0 +1,24 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:lichtschwinge"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:lichtschwinge"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:lichtschwinge"
+   }
+  ],
+  "wings": [
+   {
+    "texture": "awakened:lichtschwinge"
+   }
+  ]
+ }
+}

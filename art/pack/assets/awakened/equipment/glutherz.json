@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:glutherz"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:glutherz"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:glutherz"
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:duenenruf"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:duenenruf"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:duenenruf"
+   }
+  ]
+ }
+}

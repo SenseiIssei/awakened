@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:dunkelstern"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:dunkelstern"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:dunkelstern"
+   }
+  ]
+ }
+}

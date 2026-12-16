@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:federwerk"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:federwerk"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:federwerk"
+   }
+  ]
+ }
+}

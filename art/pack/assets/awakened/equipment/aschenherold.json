@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:aschenherold"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:aschenherold"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:aschenherold"
+   }
+  ]
+ }
+}

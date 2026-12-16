@@ -1,0 +1,24 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:drachenkaiser"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:drachenkaiser"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:drachenkaiser"
+   }
+  ],
+  "wings": [
+   {
+    "texture": "awakened:drachenkaiser"
+   }
+  ]
+ }
+}

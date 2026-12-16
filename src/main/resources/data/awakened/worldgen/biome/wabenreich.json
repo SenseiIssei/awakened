@@ -1,0 +1,45 @@
+{
+  "attributes": {
+    "minecraft:audio/background_music": {
+      "default": { "max_delay": 6000, "min_delay": 1200, "replace_current_music": true, "sound": "minecraft:music.overworld.flower_forest" }
+    },
+    "minecraft:gameplay/natural_mob_spawns": {
+      "argument": {
+        "spawn_costs": {},
+        "spawns_by_category": {
+          "ambient": [], "axolotls": [], "creature": [], "misc": [], "monster": [],
+          "underground_water_creature": [], "water_ambient": [], "water_creature": []
+        }
+      },
+      "modifier": "overlay"
+    },
+    "minecraft:visual/ambient_particles": {
+      "argument": [
+        { "particle": { "type": "minecraft:falling_honey" }, "probability": 0.0025 },
+        { "particle": { "type": "minecraft:falling_nectar" }, "probability": 0.004 },
+        { "particle": { "type": "minecraft:wax_on" }, "probability": 0.0012 }
+      ],
+      "modifier": "append"
+    },
+    "minecraft:visual/fog_color": "#d9982a",
+    "minecraft:visual/sky_color": "#f0b545",
+    "minecraft:visual/water_fog_color": "#b8781c"
+  },
+  "carvers": [],
+  "downfall": 0.2,
+  "effects": {
+    "foliage_color": "#e8b23a",
+    "dry_foliage_color": "#d89a2a",
+    "grass_color": "#e8c04a",
+    "water_color": "#e0a030"
+  },
+  "features": [
+    [], [], [], [], [], [], [],
+    ["awakened:wabe_licht_ocker", "awakened:wabe_licht_perl", "awakened:wabe_licht_pilz"],
+    [],
+    ["awakened:wabe_nest_n", "awakened:wabe_nest_s", "awakened:wabe_nest_e", "awakened:wabe_nest_w"],
+    []
+  ],
+  "has_precipitation": false,
+  "temperature": 0.9
+}

@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:schattenchor"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:schattenchor"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:schattenchor"
+   }
+  ]
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:kaiserbezwinger"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:kaiserbezwinger"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:kaiserbezwinger"
+   }
+  ],
+  "wings": [
+   {
+    "texture": "awakened:kaiserbezwinger"
+   }
+  ]
+ }
+}

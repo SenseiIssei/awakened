@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:winterstille"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:winterstille"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:winterstille"
+   }
+  ]
+ }
+}

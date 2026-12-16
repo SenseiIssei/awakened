@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:sonnenbarke"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:sonnenbarke"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:sonnenbarke"
+   }
+  ]
+ }
+}

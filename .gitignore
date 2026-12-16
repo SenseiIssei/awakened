@@ -1,0 +1,10 @@
+build/
+clientmod/build/
+.gradle/
+clientmod/.gradle/
+run/
+art/aus/
+__pycache__/
+*.pyc
+.idea/
+*.iml

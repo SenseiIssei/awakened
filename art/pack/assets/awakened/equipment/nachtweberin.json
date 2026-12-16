@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:nachtweberin"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:nachtweberin"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:nachtweberin"
+   }
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:rosenwacht"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:rosenwacht"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:rosenwacht"
+   }
+  ]
+ }
+}

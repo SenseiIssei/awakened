@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "C": "minecraft:honeycomb",
+    "G": "minecraft:gold_ingot",
+    "H": "minecraft:honey_bottle",
+    "A": "minecraft:amethyst_shard"
+  },
+  "pattern": [
+    "CGC",
+    "HAH",
+    "CGC"
+  ],
+  "result": {
+    "id": "minecraft:trial_key",
+    "count": 1,
+    "components": {
+      "minecraft:custom_data": {
+        "fs_wabe": "schluessel",
+        "fs_wabe_ladung": 3
+      },
+      "minecraft:custom_name": {
+        "text": "Wabenschlüssel",
+        "color": "gold",
+        "bold": true,
+        "italic": false
+      },
+      "minecraft:lore": [
+        { "text": "Ladungen: 3", "color": "yellow", "italic": false },
+        { "text": "Rechtsklick auf einen Bienenstock oder ein Bienennest:", "color": "gray", "italic": false },
+        { "text": "ein goldener Wirbel öffnet sich für einige Sekunden.", "color": "gray", "italic": false },
+        { "text": "Wer darin steht, kommt ins Wabenreich.", "color": "gray", "italic": false },
+        { "text": "Im Wabenreich: Schleichen + Rechtsklick führt heim.", "color": "dark_gray", "italic": false }
+      ],
+      "minecraft:enchantment_glint_override": true,
+      "minecraft:max_stack_size": 1
+    }
+  }
+}

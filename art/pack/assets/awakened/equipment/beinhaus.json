@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:beinhaus"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:beinhaus"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:beinhaus"
+   }
+  ]
+ }
+}

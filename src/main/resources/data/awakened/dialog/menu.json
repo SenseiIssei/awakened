@@ -1,0 +1,143 @@
+{
+  "type": "minecraft:multi_action",
+  "title": {
+    "text": "[ SYSTEM ]",
+    "color": "aqua",
+    "bold": true
+  },
+  "external_title": {
+    "text": "System"
+  },
+  "columns": 2,
+  "pause": false,
+  "after_action": "close",
+  "actions": [
+    {
+      "label": {
+        "text": "Status",
+        "color": "aqua"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "status"
+      }
+    },
+    {
+      "label": {
+        "text": "Hauptmenü",
+        "color": "gold"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "menu"
+      }
+    },
+    {
+      "label": {
+        "text": "Fähigkeiten",
+        "color": "light_purple"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "faehigkeiten"
+      }
+    },
+    {
+      "label": {
+        "text": "Gates",
+        "color": "red"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "gates"
+      }
+    },
+    {
+      "label": {
+        "text": "Schmiede",
+        "color": "green"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "schmiede"
+      }
+    },
+    {
+      "label": {
+        "text": "Wesen",
+        "color": "yellow"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "pet"
+      }
+    },
+    {
+      "label": {
+        "text": "Verzauberer",
+        "color": "dark_purple"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "verzauberer"
+      }
+    },
+    {
+      "label": {
+        "text": "Abholkiste",
+        "color": "gold"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "collect"
+      }
+    },
+    {
+      "label": {
+        "text": "2nd Life an/aus",
+        "color": "white"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "2ndlife"
+      }
+    },
+    {
+      "label": {
+        "text": "Ausrüstung",
+        "color": "green"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "ausruestung"
+      }
+    },
+    {
+      "label": {
+        "text": "Schädelhändler",
+        "color": "dark_red"
+      },
+      "width": 150,
+      "action": {
+        "type": "minecraft:run_command",
+        "command": "haendler"
+      }
+    }
+  ],
+  "exit_action": {
+    "label": {
+      "translate": "gui.back"
+    },
+    "width": 200
+  }
+}

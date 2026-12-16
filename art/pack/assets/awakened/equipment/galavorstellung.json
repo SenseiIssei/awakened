@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:galavorstellung"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:galavorstellung"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:galavorstellung"
+   }
+  ]
+ }
+}

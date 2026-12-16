@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:moderkrone"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:moderkrone"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:moderkrone"
+   }
+  ]
+ }
+}

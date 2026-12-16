@@ -1,0 +1,19 @@
+{
+ "layers": {
+  "humanoid": [
+   {
+    "texture": "awakened:himmelslotse"
+   }
+  ],
+  "humanoid_baby": [
+   {
+    "texture": "awakened:himmelslotse"
+   }
+  ],
+  "humanoid_leggings": [
+   {
+    "texture": "awakened:himmelslotse"
+   }
+  ]
+ }
+}
